@@ -36,26 +36,6 @@ employee_management
 
 ---
 
-## 📁 Project Structure
-
-```
-employee-management-system/
-│
-├── sql/
-│   ├── schema/
-│   │   └── 01_create_database.sql      # Database & table creation
-│   ├── data/
-│   │   └── 02_insert_sample_data.sql   # 15 sample employees + salary data
-│   ├── views/
-│   │   └── 03_create_views.sql         # 4 reporting views
-│   └── queries/
-│       └── 04_queries.sql              # 14 SQL queries (JOINs to CTEs)
-│
-├── docs/
-│   └── schema_diagram.md               # ER diagram (text format)
-│
-└── README.md
-```
 
 ---
 
